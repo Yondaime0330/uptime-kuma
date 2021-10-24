@@ -82,7 +82,7 @@ body:
     id: nodejs-version
     attributes:
       label: "🟩 NodeJS Version"
-      description: "What version of NodeJS are you running?"
+      description: "If running in the host, Which version of NodeJS are you running?"
       options:
         - 14
         - 16
@@ -95,6 +95,8 @@ body:
       label: "📝 Relevant log output"
       description: Please copy and paste any relevant log output. This will be automatically formatted into code, so no need for backticks.
       render: shell
+    validations:
+      required: false
   - type: checkboxes
     id: no-duplicate-issues
     attributes:
